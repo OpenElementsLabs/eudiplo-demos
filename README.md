@@ -1,13 +1,15 @@
 # EUDI Wallet Demos
 
 Landing page for the three EUDI Wallet demos that Open Elements built on
-[EUDIPLO](https://github.com/EUDIPLO/eudiplo):
+[EUDIPLO](https://github.com/EUDIPLO/eudiplo).
 
-| Demo | What it shows | Default address |
-| --- | --- | --- |
-| Demo Government (demo-gov-issuer) | Issues a test ID into the wallet | http://localhost:3000 |
-| Neon Nights (urban-entertainment) | Age verification: the club learns only "over 18" | http://localhost:3001 |
-| The Pearls (the-pearls) | Guest identity from the wallet, booking issued back into it | http://localhost:3002 |
+Live: https://eudi.solutions
+
+| Demo | What it shows | Live | Local |
+| --- | --- | --- | --- |
+| Demo Government (demo-gov-issuer) | Issues a test ID into the wallet | https://gov.eudi.solutions | http://localhost:3000 |
+| Neon Nights (urban-entertainment) | Age verification: the club learns only "over 18" | https://neon-nights.eudi.solutions | http://localhost:3001 |
+| The Pearls (the-pearls) | Guest identity from the wallet, booking issued back into it | https://pearls.eudi.solutions | http://localhost:3002 |
 
 Design: Figma "EUDIPLO Demo Designs", frame "Cover — EUDI Wallet Demos" (node 79:3).
 
