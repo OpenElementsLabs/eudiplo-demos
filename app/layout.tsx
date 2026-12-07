@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible_Next, Big_Shoulders, Cormorant_Garamond, Geist_Mono, Inter, Jost } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 // The page's own type.
@@ -28,7 +29,23 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   const fonts = [inter, display, mono, serif, jost, atkinson].map((font) => font.variable).join(" ");
   return (
     <html lang="en" className={fonts}>
-      <body>{children}</body>
+      <body>
+        {children}
+
+        {/* Plausible Analytics */}
+        <Script async src="https://plausible.io/js/pa-g1XiU00EShrXibNKkCEj4.js" strategy="afterInteractive" />
+        <Script
+          id="plausible-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.plausible = window.plausible || function() { (plausible.q = plausible.q || []).push(arguments) };
+              plausible.init = plausible.init || function(i) { plausible.o = i || {} };
+              plausible.init();
+            `,
+          }}
+        />
+      </body>
     </html>
   );
 }
